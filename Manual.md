@@ -14,21 +14,21 @@ Titles of figures contain the names of files and the number of a spectrum from t
 The upper graph pane reflects the spectrum in the column, and the lower one reflects the spectrum in the row of SSM.
 
 5.	Colormap could be changed in the Settings window. It is possible to apply different colormaps or to present the matrix as a grayscale image.
- 
- 
- 
-
- 
- 
- 
- 
+![](https://downloader.disk.yandex.ru/preview/60a39b7af128ea869628c6780f341e7f59820e12cacedfe150414e3a03a8bab1/5f3c1214/qs0SDJ7NkHiJMFQ32u--8kysbpTbs9gQ1hfJsiML94GZPQHIOMcc7FvsXGA-Z_Qj2882sGp9amgdSAht5efO-Q==?uid=0&filename=2020-05-31_16-19-22.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/2e8a6b025820fe50dc8f03ce9763d769d83fcee27084d41a5c2154f214e28bb6/5f3c14cf/MMDTgYySuJgGP_S0zlIb7YgQiIoe9DpOVyqh6TKDE5dVWaooULcIstYvDtbt9aBVHQZeKD0U52LaQk0ZJuyDQQ==?uid=0&filename=2020-03-31_10-45-38.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/543204714441db12f474735f50bdce5b666382b38df6004fed29525128c14e4b/5f3c1504/RicGPaAy7FSFRNWcSmYnG7bQbYgpReBnp6MCnjBejHuVOBuIWV0WCquhF2sPorMExi6V03nWkFreCcNypK3Ntg==?uid=0&filename=2020-03-31_10-47-48.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/f24de6d3f9184ab75e469659b0dcd689831bfa211ebea347a6df9edcebfdffed/5f3c1547/BEWlZ9yzVILVVazSZvDNqi00tdizZssnnQL1LZqQjPGacnaAcAw5-rIZPVrQJ0Fb3uwHaRGYfnmIeilNxyBaZw==?uid=0&filename=2020-05-31_16-20-33.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/71deed279ce81ef75f941c5c4ebd7569c8e4a20b3e37ebdd4d277833b3b836a5/5f3c15ab/MWBU7CeIKgFNQKXvJnMFyMGVIiWbmAlGgSlbtQpjAuE9elwa-PRf88WUOW4gi8IohLIu32XEXYMRTx-peLr-7g==?uid=0&filename=2020-03-31_10-48-20.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/9ee2cf853b48a950bf32f690d9e92e889a6ae141a78f9dd03de090099a6244e5/5f3c157f/QCjCz243a1FrlpAL7up11yICl7nG_NwwjTmmx3kTxfmP7_Tw09MWruPGCd4F0Qjo8obv58y4a1__a58JLkuM8w==?uid=0&filename=2020-05-31_16-21-29.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
 
 6.	One could zoom in graph pane for one spectrum or both spectra by checking the checkbox “Same X scale”. To unzoom spectra, one could use double-click. While zooming the area one could press the “+” or “-” button to include or exclude the current m/z range from the cosine measure calculation. If the “+” button is clicked before excluding anything, it excludes everything except the active range 
- 
- 
- 
+![](https://downloader.disk.yandex.ru/preview/2361c72513eb0b0d922f75ffd50127d84998d4d0036c4f815400e33ba06c227a/5f3c167c/qdLB-vKNOXa29Wos_ilL7hTxEMhibY3sev0dnJw6C086Omz6m_wAMhXDpv5QYPJGKsgreq41wQk9cC8H5F1FkQ==?uid=0&filename=2020-05-19_16-47-16.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/246a1756f2ac977d249af9e8c73f1e0f0344889956f5069bce1da777bcbc9d34/5f3c16af/IcXojNLhX0RGWtumvw6--Xangppo7f88j3P7NZf8jzykR7kcLRh8wN3oN0ze9-ZUZvlOH3RGaQi88GAhCamoKg==?uid=0&filename=2020-05-31_16-26-18.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/a8479eca50f1675ded09c4436a4a8fdad9760acbb35a7fddda36f4706c2cf0f5/5f3c16cd/GiizwpjW-1DEFuzkIz5WFAz5YQcwUC6bbDBiT_A-H5N7SkA5P04xFqaQBa6kgrlluh-phjD81eDCcDiM1USPew==?uid=0&filename=2020-05-31_16-28-52.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+
 Unzoom after button “+” click (by double-clicking on a graph pane):
- 
+![](https://downloader.disk.yandex.ru/preview/c5d32bb43bdd32ebfddec3c870018869b21824a5287b815672e78aa2d94c84aa/5f3c1722/wzGcpw614jC7Tm2a7yBFJeCms6ceBvZsjrLsyMgSVqYntSHgb-fF5RzingbJT-mV5Br0WHIUyaRWeGNVf9pfUg==?uid=0&filename=2020-05-19_16-53-35.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+
 7.	By removing the checked ranges of included and excluded m/z ranges from the list-box, one could modify the existing mesh of the m/z array.
  
 Press “Remove” to delete checked range (so the range is altered from “+” to “-” and vice versa):

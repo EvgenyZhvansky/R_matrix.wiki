@@ -7,6 +7,7 @@
 
 4.	One could select any pixel on the cosine measure matrix to view the corresponding spectra of that pixel. Also one could select another pixel marked with a circle cursor by pressing arrow keys. 
 Titles of figures contain the names of files and the number of a spectrum from this file (after moving median filtration if it was applied). The cosine similarity measure is also reflected above the spectra (in the top-left corner of the right panel with spectra as R=...). The colormap could be changed in Settings by the user choice
+![](https://downloader.disk.yandex.ru/preview/b8d7a6842526f221efa039f531f088d3e0a30e59cd473ba0c331e62b516a9a78/5f3c13ac/KyG2rxELqxhDuDzWQqZXmuwtljMSRO1mMb6zkoUstEY_uSt1n02lOVWP2gA_vFpLGaiJAkweBeJpKrF4WAB7Bw==?uid=0&filename=2020-05-19_16-45-55.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
 
  
  

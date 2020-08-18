@@ -30,28 +30,30 @@ Unzoom after button “+” click (by double-clicking on a graph pane):
 ![](https://downloader.disk.yandex.ru/preview/c5d32bb43bdd32ebfddec3c870018869b21824a5287b815672e78aa2d94c84aa/5f3c1722/wzGcpw614jC7Tm2a7yBFJeCms6ceBvZsjrLsyMgSVqYntSHgb-fF5RzingbJT-mV5Br0WHIUyaRWeGNVf9pfUg==?uid=0&filename=2020-05-19_16-53-35.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
 
 7.	By removing the checked ranges of included and excluded m/z ranges from the list-box, one could modify the existing mesh of the m/z array.
- 
-Press “Remove” to delete checked range (so the range is altered from “+” to “-” and vice versa):
- 
-Press the “Reset ranges” button to clear all ranges and to calculate the SSM in a whole m/z range.
- 
+![](https://downloader.disk.yandex.ru/preview/a8e9ca7e10f98972bd0f72191a42615998e524dacfe5130aa609c27202db3687/5f3c17dc/AExLOWnSbPLjN6sAWcKfkwPNXeV57FDUodLqSAuasNeHrQGkx7JZHU1dXHhSdK_xxS78Pbk2Dhw7nculKbpejg==?uid=0&filename=2020-05-19_16-54-00.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
 
-8.	Threshold level. Threshold level.
+Press “Remove” to delete checked range (so the range is altered from “+” to “-” and vice versa):
+![](https://downloader.disk.yandex.ru/preview/525540c863675b4411d7d5ab74033fd3f4171c61c49522ab04b645d33071bc88/5f3c1807/hpVy8aL1Q0IgrqF8irFMoKmIUg8NewxwovUsYSJiAVy1t6SZ9r-9fz0iRPwDOscoaocqwkcOXxt-25kD94pMnw==?uid=0&filename=2020-05-19_16-54-48.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+
+Press the “Reset ranges” button to clear all ranges and to calculate the SSM in a whole m/z range.
+![](https://downloader.disk.yandex.ru/preview/b6b273a56c8b86376cfd5a52147bdcbcd6e97efba2affd9fa0dcc3cc351de108/5f3c182e/ht5F-cilpgzbdPP0T8Dj1IHjpDNbsoypVbvjHyGAN6emOgAxiu8sVUTUzcATueoQb95wrU_ZgqdaUiscRvzSSA==?uid=0&filename=2020-05-31_16-32-20.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
+
+8.	Threshold level.
 This slider can be used to filter noise intensities from being taken into account. It can take the values between 0% and 10%. 0% percent means that all intensities are taken into account for SSM calculation. 10% means that in each scan, intensity values lower than 10% of their maximum in the scan will be set to zero.
+![](https://downloader.disk.yandex.ru/preview/06d710eb427549486c404c7c58dce48785b86732e5276954a75c808eacca2258/5f3c187e/IcExxsdq2wWEigFzYSlGePYve6rtW2k2QF8OsBxZFHPPDqz2duAbcykZLfZCjNtNPyB1UOVSgkwB9583VEM7aA==?uid=0&filename=2020-05-19_16-56-00.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
  
 9.	Outliers level.
 Outliers slider allows excluding those pixels (columns and rows), whose sum of values is less than the value of the outliers level. Outliers level could be varied to exclude those spectra (both rows and columns of these spectra) from consideration, whose sum of similarity values to other spectra is less than the selected percent of range of this sum for all spectra. Outliers level varies from 0%, when all of the scans will be considered, to 100%, which means that only one scan will be left (of course, that doesn’t make sense, but values under 100% could be considered).
- 
+![](https://downloader.disk.yandex.ru/preview/651ea3666b4a98499e42350f7995ea976003b11003e6c7a6fbc54b3c3f6a18b9/5f3c18a3/JL-oP5mX9mWSK327gXPd967p-igtTNY94whtzqMk4jtPz5EdeGdjm2IjDWiODE90EYJYG4Kj_uWW8CLPrGYbiA==?uid=0&filename=2020-05-19_16-57-25.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048) 
 The range of outlier levels is 0 - 100%. 0 corresponds to the minimum of the sum of R values in columns (or rows as they are equal), and 100 corresponds to the maximum.
 
 10.	“Save” button allows saving the cosine measure matrix view as a .png, .jpg, .bmp, or .gif file or both SSM view and two spectra, or stream the cosine measure matrix and other data in .txt file. Also one could call the context menu by clicking the right mouse button on the graph panes with spectra.
 There are four options to save the results: 1) saving figures of both spectra similarity matrix and two spectra corresponding to a selected pixel in an automated way by “Save images”; 2) saving figures of the spectra similarity matrix with choosing name and extension of the file by “Save image as…”; 3) save two spectra in .emf vector format through the context menu of the graph pane; 4) saving data in a text file in automated mode by “Save data”. Data is tab-separated in the last option and includes coordinates of clicked pixel, filenames of the corresponding measurements and scans, mass spectra of selected pixels (both included and excluded from calculations separately), m/z array and SSM.
-
- 
+![](https://downloader.disk.yandex.ru/preview/51d66921adcbda8537b138c50d337bd07e32bf3db480802af9606326fb8455ca/5f3c18c8/GJIHQ2NujPRPL30ZPscpwxNgsOilMKzeFuZ_maJd7YYWQRVIK4bwZKfj7-cd0n7gJsFt_nbm49_WhpG8_daT9w==?uid=0&filename=2020-05-19_16-57-51.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
 
 11.	Convert one or multiple mzXML files to .mat format via executable file mzXML2mat.exe (https://yadi.sk/d/sGVGPpEjst9Ujw). Requires 1GB of free space in the system partition. First, select the desired mzXML files in the open file dialog, then follow the instructions in the command window and wait until the process is finished. It will create a “data.mat” file in the same directory, where mzXML files were taken from. The file could be renamed in the future by the user. The parameters are listed below. Conversion will be processed after setting the parameters. Wait for the "Press any key to exit... " message.
- 
- It will create a “data.mat” file in the same directory, where mzXML files were taken from. The file could be renamed in future by the user. The parameters are listed below. Conversion will be processed after setting the parameters. Wait for the "Press any key to exit... " message.
+![](https://downloader.disk.yandex.ru/preview/8d7ed6cf2c7452b92ea49f0257d7a0a35f1bd759af38c54268f4ad967c01106e/5f3c1911/L1nzrgyrvDKIf7UHMIjbo5iluhQz2YixoL2hMSFQ--yC-Pp_UfDattXVrRqis1P9poGKukgRWPbUKimNKavt3A==?uid=0&filename=2020-08-14_19-06-47.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048) 
+It will create a “data.mat” file in the same directory, where mzXML files were taken from. The file could be renamed in the future by the user. The parameters are listed below. Conversion will be processed after setting the parameters. Wait for the "Press any key to exit... " message.
 
 m/z min: float, optional
 Lowest m/z cutoff: Mz lower than m/z min would not be converted and processed. The default value is 200. Acceptable values m/z > 0.
@@ -95,6 +97,6 @@ The total number of scans in output (N) affects the time or even the possibility
 http://proteowizard.sourceforge.net/download.html
 It requires Microsoft.NET 4.7.2 Framework to be installed.
 The program should be used for raw (MS1 level) files to be converted with the parameters that are indicated in the screenshot below:
- 
+![](https://downloader.disk.yandex.ru/preview/450f27457dd2a22476d3362213fc20c29b1a981d337aace38e8401a13790f878/5f3c194e/Icf75W0I48nW3sg6nWjUYx67RKAmUn15w_QdwFJ2Jiiw2zS1Xr4_zTM89MroOlPWIp4UuPUte4WOyH_AOe7ZKg==?uid=0&filename=2020-03-30_13-19-12.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048) 
 The parameters could vary due to the version of the MSConverterGUI. The most important parameters to be set are in the Options block.
 

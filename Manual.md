@@ -109,6 +109,7 @@ filenames: list
 A list of mzXML files.
 
 mzmin: float, optional
+ 
 Lowest m/z cutoff: Mz lower than mzmin would not be converted and processed. The default value is 200. Acceptable values m/z > 0.
 
 mzmax: float, optional

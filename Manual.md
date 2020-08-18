@@ -3,6 +3,7 @@
 2.	Download all files from https://github.com/EvgenyZhvansky/R_matrix/tree/master/mzXMLReader/bin/Release in any directory and run SSM_display.exe file.
 
 3.	Create a cosine similarity spectra matrix with the SSM_display software by selecting .mat file that was created in a previous step by pressing “Open data” button.
+![](https://downloader.disk.yandex.ru/preview/98cde9971e09a620f119bf97e6caa04b4b8c84311c3f208ce09bd0c8c908aab9/5f3c1329/yxayIPz3RJdeAEbSfR0OmS1dkrIuOiJycHJpISLi2mP7F1cIylNlWHQdubrGz-4egPSNIziwED3tIu1BnZ1WyA==?uid=0&filename=2020-03-31_10-23-54+%282%29.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&owner_uid=99613579&size=2048x2048)
 
 4.	One could select any pixel on the cosine measure matrix to view the corresponding spectra of that pixel. Also one could select another pixel marked with a circle cursor by pressing arrow keys. 
 Titles of figures contain the names of files and the number of a spectrum from this file (after moving median filtration if it was applied). The cosine similarity measure is also reflected above the spectra (in the top-left corner of the right panel with spectra as R=...). The colormap could be changed in Settings by the user choice

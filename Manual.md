@@ -75,21 +75,27 @@ Convert one or multiple mzXML files to .mat format via executable file mzXML2mat
 It will create a “data.mat” file in the same directory, where mzXML files were taken from. The file could be renamed in the future by the user. The parameters are listed below. Conversion will be processed after setting the parameters. Wait for the "Press any key to exit... " message.
 
 m/z min: float, optional
+ 
 Lowest m/z cutoff: Mz lower than m/z min would not be converted and processed. The default value is 200. Acceptable values m/z > 0.
 
 m/z max: float, optional
+ 
 Highest m/z cutoff: Mz higher than m/z max would not be converted and processed. The default value is 1000. Acceptable values m/z > m/z min.
 
 m/z bin: float, optional
+ 
 The bin width of m/z array: a step of m/z array, which will be used for binning spectra to the vector in space from m/z min to m/z max with step m/z bin. The default value is 0.1. Acceptable values m/z < (m/z max - m/z min).
 
 median width: int, optional
+ 
 The number of scans to be averaged with a moving median filter (https://doi.org/10.1038/s41598-018-37560-0). Moving median filter width and step are equal to the median width. The default value is None. If the value is None then median width is recalculated in a way to binned median spectra not to exceed allowed space in RAM. Acceptable values from 0 to the minimum number of scans in measurements.
 
 GB_max: int, optional
+ 
 The allowed maximum of RAM space (in GB) to be allocated for scans stored in measurements. The default value is 2. Acceptable values from 1 to the actual free RAM space.
 
 Notes:
+ 
 If median width is specified, the number of scans to be taken into account from each measurement will be calculated due to RAM limits. So, only the first scans from each mzXML file will be processed for the RAM limit to be not exceeded. For example, if each scan in any measurement would be 1GB size, n_median=1, and each measurement consists of 10 scans (total 2 measurements), then only the first scan of each measurement will be placed in the output dataset due to the 2GB RAM limit. Whereas skipping n_median (n_median=None) would lead to automated n_median calculation, which means n_median would be set to 10 in this example.
 The total number of scans in output (N) affects the time or even the possibility of the SSM_display to make calculations. Higher N will lead to the size of the calculated SSM as N2. Thus, the user should control the N for not to exceed RAM in the SSM_display process.
 
@@ -97,25 +103,34 @@ The python script mzXML2mat.py could be used otherwise for the same purposes in 
 The most important function here is read_and_convert_data(filenames, mzmin=200, mzmax=1000, mz_bin=0.1, n_median=None, GB_max=2), which performs calculating m/z array for binned spectra; binned spectra; median filtering of binned spectra.
 
 Parameters:
-filenames: list
+ 
+filenames: list 
+
 A list of mzXML files.
 
 mzmin: float, optional
 Lowest m/z cutoff: Mz lower than mzmin would not be converted and processed. The default value is 200. Acceptable values m/z > 0.
 
 mzmax: float, optional
+ 
 Highest m/z cutoff: Mz higher than mzmax would not be converted and processed. The default value is 1000. Acceptable values m/z > mzmin.
-
+ 
 mz_bin: float, optional
+ 
 The bin width of the m/z array: a step of the m/z array, which will be used for binning spectra to the vector in space from mzmin to mzmax with step mz_bin. The default value is 0.1. Acceptable values m/z <(mzmax - mzmin).
-
+ 
+ 
 n_median: int, optional
+ 
 The number of scans to be averaged with a moving median filter (https://doi.org/10.1038/s41598-018-37560-0). Moving median filter width and step are equal to the n_median. The default value is None. If the value is None then n_median is recalculated in a way to binned median spectra not to exceed allowed space in RAM. Acceptable values from 0 to the minimum number of scans in measurements.
 
 GB_max: int, optional
+ 
 The allowed maximum of RAM space (in GB) to be allocated for scans storing in measurements. The default value is 2GB. Acceptable values from 1 to the actual free RAM space.
-
+ 
+ 
 Returns:
+
 mz_array, binned_spectra, scans_count: tuple
 
 mz_array: m/z bin values.

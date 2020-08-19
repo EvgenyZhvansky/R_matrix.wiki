@@ -2,6 +2,8 @@ Mass spectrometry methods are widely used for the analysis of biological and med
 
 Manual is available [here](https://github.com/EvgenyZhvansky/R_matrix/wiki/Manual)
 
+Examples of the data are [here](https://yadi.sk/d/fswyNmd8taKGmw)
+
 Cases of analyses are available [here](https://github.com/EvgenyZhvansky/R_matrix/wiki/Analysis-cases)
 
-The program is [here](https://github.com/EvgenyZhvansky/R_matrix/releases/tag/V0.9)
+The program is [here](https://github.com/EvgenyZhvansky/R_matrix/releases/tag/V0.91)

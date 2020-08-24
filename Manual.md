@@ -1,5 +1,5 @@
 # 1.	
-Download .mat file data examples from here: https://yadi.sk/d/fswyNmd8taKGmw. You could prepare your own .mat file from .mzXML files as described in the 11 section of this manual. You could convert raw MS files to .mzXML files as described in the 12 section of this manual.
+Download .mat file data examples from here: https://yadi.sk/d/fswyNmd8taKGmw. You could prepare your own .mat file from .mzXML files as described in the [11](https://github.com/EvgenyZhvansky/R_matrix/wiki/Manual#11) section of this manual. You could convert raw MS files to .mzXML files as described in the [12](https://github.com/EvgenyZhvansky/R_matrix/wiki/Manual#12) section of this manual.
 
 
 # 2.	

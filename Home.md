@@ -5,7 +5,6 @@ Manual is available [here](https://github.com/EvgenyZhvansky/R_matrix/wiki/Manua
 The screencast of the SSM display tool is available [here](https://youtu.be/s9I5s4NQAf0):
 <div align="center">
   <a href="https://www.youtube.com/watch?v=s9I5s4NQAf0"><img src="https://img.youtube.com/vi/s9I5s4NQAf0/0.jpg" alt="IMAGE ALT TEXT"></a>
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/s9I5s4NQAf0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 Examples of the data are [here](https://yadi.sk/d/fswyNmd8taKGmw)

@@ -11,4 +11,4 @@ Examples of the data are [here](https://yadi.sk/d/fswyNmd8taKGmw)
 
 Cases of analyses are available [here](https://github.com/EvgenyZhvansky/R_matrix/wiki/Analysis-cases)
 
-The program is [here](https://github.com/EvgenyZhvansky/R_matrix/releases/tag/V0.91)
+The last release is available [here](https://github.com/EvgenyZhvansky/R_matrix/releases/tag/V0.91)

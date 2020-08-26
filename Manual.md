@@ -1,4 +1,4 @@
-## See the screencast of the SSM display tool usage here:
+### See the screencast of the SSM display tool usage here:
 <div align="center">
   <a href="https://www.youtube.com/watch?v=s9I5s4NQAf0"><img src="https://img.youtube.com/vi/s9I5s4NQAf0/0.jpg" alt="SSM_display screencast"></a>
 </div>

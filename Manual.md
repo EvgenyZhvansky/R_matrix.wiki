@@ -151,6 +151,6 @@ Convert any mass spectra files to files in mzXML format via MsConvertGUI from th
 http://proteowizard.sourceforge.net/download.html
 It requires Microsoft.NET 4.7.2 Framework to be installed.
 The program should be used for raw (MS1 level) files to be converted with the parameters that are indicated in the screenshot below:
-![](https://api.monosnap.com/file/download?id=KhMWD0bNEaKNUVgOLzt6k3qqBatPEt) 
+![](https://api.monosnap.com/file/download?id=ZQ4YJox2zC52DTKEvkvzs4LCPB2otg) 
 The parameters could vary due to the version of the MSConverterGUI. The most important parameters to be set are in the Options block.
 

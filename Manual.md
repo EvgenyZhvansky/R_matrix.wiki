@@ -1,3 +1,8 @@
+# See the screencast of the SSM display tool usage here:
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=s9I5s4NQAf0"><img src="https://img.youtube.com/vi/s9I5s4NQAf0/0.jpg" alt="SSM_display screencast"></a>
+</div>
+
 # 1.	
 Download .mat file data examples from here: https://yadi.sk/d/fswyNmd8taKGmw. You could prepare your own .mat file from .mzXML files as described in the [11](https://github.com/EvgenyZhvansky/R_matrix/wiki/Manual#11) section of this manual. You could convert raw MS files to .mzXML files as described in the [12](https://github.com/EvgenyZhvansky/R_matrix/wiki/Manual#12) section of this manual.
 
@@ -70,7 +75,11 @@ There are four options to save the results: 1) saving figures of both spectra si
 
 
 # 11.
-Convert one or multiple mzXML files (should be prepared with options described in 12 section)  to .mat format via executable file mzXML2mat.exe (https://yadi.sk/d/sGVGPpEjst9Ujw). Requires 1GB of free space in the system partition. First, select the desired mzXML files in the open file dialog, then follow the instructions in the command window and wait until the process is finished. It will create a “data.mat” file in the same directory, where mzXML files were taken from. The file could be renamed in the future by the user. The parameters are listed below. Conversion will be processed after setting the parameters. Wait for the "Press any key to exit... " message.
+See the screencast of the process of the creation of mat file here:
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=AmpwKeMrG8I"><img src="https://img.youtube.com/vi/AmpwKeMrG8I/0.jpg" alt="SSM_display screencast"></a>
+</div>
+Convert one or multiple mzXML files (should be prepared with options described in [12](https://github.com/EvgenyZhvansky/R_matrix/wiki/Manual#12) section)  to .mat format via executable file mzXML2mat.exe (https://yadi.sk/d/sGVGPpEjst9Ujw). Requires 1GB of free space in the system partition. First, select the desired mzXML files in the open file dialog, then follow the instructions in the command window and wait until the process is finished. It will create a “data.mat” file in the same directory, where mzXML files were taken from. The file could be renamed in the future by the user. The parameters are listed below. Conversion will be processed after setting the parameters. Wait for the "Press any key to exit... " message.
 ![](https://api.monosnap.com/file/download?id=y2HpKGZ4J3t3jwbuF146nUlXZc7sH6) 
 It will create a “data.mat” file in the same directory, where mzXML files were taken from. The file could be renamed in the future by the user. The parameters are listed below. Conversion will be processed after setting the parameters. Wait for the "Press any key to exit... " message.
 
@@ -147,6 +156,10 @@ The total number of scans in output (N) affects the time or even the possibility
 
 
 # 12.	
+See the screencast of the process of the creation of mzXML files here:
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=wYMMqlpFCcY"><img src="https://img.youtube.com/vi/wYMMqlpFCcY/0.jpg" alt="SSM_display screencast"></a>
+</div>
 Convert any mass spectra files to files in mzXML format via MsConvertGUI from the ProteoWizard project, which is available from here:
 http://proteowizard.sourceforge.net/download.html
 It requires Microsoft.NET 4.7.2 Framework to be installed.

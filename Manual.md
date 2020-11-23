@@ -17,7 +17,7 @@ Create a cosine similarity spectra matrix with the SSM_display software by selec
 
 
 # 4.	
-One could select any pixel on the cosine measure matrix to view the corresponding spectra of that pixel. Also one could select another pixel marked with a circle cursor by pressing arrow keys. 
+One could select any pixel on the cosine measure matrix to view the corresponding spectra of that pixel. Also one could select another pixel marked with a circle cursor by pressing arrow keys. The user is not allowed to select pixels outside of the SSM view. In the case, if the user clicks outside of the SSM or moves outside of the SSM with arrow keys, nearest to the cursor position SSM pixel is selected.
 Titles of figures contain the names of files and the number of a spectrum from this file (after moving median filtration if it was applied). The cosine similarity measure is also reflected above the spectra (in the top-left corner of the right panel with spectra as R=...). The colormap could be changed in Settings by the user choice
 ![](https://user-images.githubusercontent.com/19664293/92993954-b85a0800-f4fe-11ea-820e-5a9eb860a4f3.png)
 ![](https://user-images.githubusercontent.com/19664293/92993957-bb54f880-f4fe-11ea-9dfd-f02c175defd7.png)
